@@ -23,7 +23,7 @@ source:
     - 0011-mac-icons-only-in-bundle.patch  # [osx]
 
 build:
-  number: 0
+  number: 1
   # pyproj no longer supports py311
   skip: true  # [py2k or py<312]
 
@@ -97,6 +97,8 @@ requirements:
     - psycopg2
     # Point Clouds. Need only C/C++ package
     - libpdal
+    # libqgis_core links libdraco itself: listed so its run_exports pin that soname
+    - draco
     # no laz-perf: QGIS builds its own copy (WITH_INTERNAL_LAZPERF, default
     # on), which needs internal headers the conda package doesn't ship, and
     # the conda headers clash with it on Windows' include order
