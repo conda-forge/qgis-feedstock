@@ -22,7 +22,7 @@ source:
     - 0007-link-python-module.patch  # [osx]
 
 build:
-  number: 1
+  number: 2
   # pyproj no longer supports py311
   skip: true  # [py2k or py<312]
 
@@ -92,6 +92,7 @@ requirements:
     # Point Clouds. Need only C/C++ package
     - libpdal
     - laz-perf
+    - draco
     - ocl-icd      # [linux]
     - khronos-opencl-icd-loader      # [win or osx]
     - libgl-devel                            # [linux]
