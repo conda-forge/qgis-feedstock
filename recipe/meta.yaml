@@ -92,6 +92,7 @@ requirements:
     # Point Clouds. Need only C/C++ package
     - libpdal
     - laz-perf
+    - draco
     - ocl-icd      # [linux]
     - khronos-opencl-icd-loader      # [win or osx]
     - libgl-devel                            # [linux]
