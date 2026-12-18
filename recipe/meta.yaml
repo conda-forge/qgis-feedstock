@@ -1,4 +1,4 @@
-{% set version = "4.4.0" %}
+{% set version = "4.4.1" %}
 
 package:
   name: qgis
@@ -6,7 +6,7 @@ package:
 
 source:
   url: https://qgis.org/downloads/qgis-{{ version }}.tar.bz2
-  sha256: 1080c2c27e90c77d149ed3fee4f7098847ce4ecb37aec599ed296cd549bda454
+  sha256: 78b2b8194bfbd7f267a77d4ab6f3887ffbc767d433a5a854ac67ce706085dd03
   patches:
     - 0001-fix-protobuf-23.patch
     - 0002-skip-dot-in-path.patch  # [win]
@@ -23,7 +23,7 @@ source:
     - 0011-mac-icons-only-in-bundle.patch  # [osx]
 
 build:
-  number: 1
+  number: 0
   # pyproj no longer supports py311
   skip: true  # [py2k or py<312]
 
