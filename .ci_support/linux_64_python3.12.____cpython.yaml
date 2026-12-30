@@ -29,7 +29,7 @@ geos:
 gsl:
 - '2.8'
 icu:
-- '78'
+- '79'
 libgdal:
 - '3.13'
 libpdal:
@@ -43,7 +43,7 @@ pin_run_as_build:
     min_pin: x.x
     max_pin: x.x
 postgresql:
-- '18'
+- '19'
 proj:
 - '9.9'
 python:
